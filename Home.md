@@ -21,12 +21,6 @@ Kaggle (2019)
 
 ## Articles
 
-<https://www.nature.com/articles/s41538-018-0032-6>
-> "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration"  
-Dooley, D.M., Griffiths, E.J., Gosal, G.S., Buttigieg, P.L., Hoehndorf R., Lange, M.C., Schriml, L.M., Brinkman, F.S.L., Hsiao , W.W.L.  
-*npj Sci Food* 2, 23 (2018)  
-<https://doi.org/10.1038/s41538-018-0032-6>
-
 <http://www.pascal-hitzler.de/pub/wop2014-material.pdf>
 > "An Ontology Design Pattern for Material Transformation"  
 Vardeman, C., Krisnadhi, A., Cheatham, M., Janowicz, K., Ferguson, H., Hitzler, P., Buccellato, A., Thirunarayan, K., Berg-Cross, G., Hahmann, T.  
@@ -35,6 +29,18 @@ Vardeman, C., Krisnadhi, A., Cheatham, M., Janowicz, K., Ferguson, H., Hitzler, 
 
 <http://ceur-ws.org/Vol-1302/paper5.pdf>
 > "An ontology design pattern for cooking recipes: classroom created"  
-Sam, M., Krisnadhi, A.A., Wang, C., Gallagher, J.C., Hitzler, P.  
+Sam, M., Krisnadhi, A., Wang, C., Gallagher, J.C., Hitzler, P.  
 *Proceedings of the 5th International Conference on Ontology and Semantic Web Patterns* 1302, 49–60 (2014)  
 <https://dl.acm.org/doi/10.5555/2878937.2878943>
+
+<https://www.nature.com/articles/s41538-018-0032-6>
+> "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration"  
+Dooley, D.M., Griffiths, E.J., Gosal, G.S., Buttigieg, P.L., Hoehndorf R., Lange, M.C., Schriml, L.M., Brinkman, F.S.L., Hsiao , W.W.L.  
+*npj Sci Food* 2, 23 (2018)  
+<https://doi.org/10.1038/s41538-018-0032-6>
+
+<http://people.cs.ksu.edu/~hitzler/pub2/mom-recipes-example.pdf>
+> "A Tutorial on Modular Ontology Modeling with Ontology Design Patterns: The Cooking Recipes Ontology"  
+Hitzler, P., Krisnadhi, A.  
+*arXiv* (2018)  
+<https://arxiv.org/abs/1808.08433>
